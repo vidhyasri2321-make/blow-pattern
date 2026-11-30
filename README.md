@@ -2,3 +2,4 @@
 "# remove" 
 "# removes" 
 "# blow-pattern" 
+"# num-pattern" 
